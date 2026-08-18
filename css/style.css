@@ -1,0 +1,45 @@
+/* Zera margens, preenchimentos e ajusta o modelo de caixa */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Define altura total do documento */
+html, body {
+  height: 100%;
+}
+
+/* Melhora a fluidez do texto */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Torna imagens e mídias responsivas */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Herda fontes para elementos de texto */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* Remove estilos de listas */
+ul, ol {
+  list-style: none;
+}
+h1, h2, h3 { 
+    text-align: center;
+
+}
+img {
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    border-radius: 30px;
+
+}
+
